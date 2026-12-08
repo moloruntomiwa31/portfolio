@@ -160,3 +160,32 @@ html.lenis body {
     gap: 0.4rem;
   }
 }
+
+/* Inline links inside body text: always underlined so they read as links on touch screens. */
+.text-link {
+  color: #fff;
+  text-decoration: underline;
+  text-decoration-color: #525252;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  transition: text-decoration-color 0.2s ease;
+}
+.text-link:hover {
+  text-decoration-color: #fff;
+}
+
+/* "Open to work" status dot */
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #4ade80;
+  animation: status-pulse 2.4s ease-out infinite;
+}
+@keyframes status-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.55); }
+  70%, 100% { box-shadow: 0 0 0 7px rgba(74, 222, 128, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .status-dot { animation: none; }
+}

@@ -29,7 +29,7 @@ export const experiences = readable<Experience[]>([
   },
   {
     date: "October - November 2025",
-    title: "Frontend Developer, HNG Internship",
+    title: "Frontend Intern, HNG Internship",
     description:
       "Shipped frontend projects with cross-functional teams in a fast-paced internship.",
     badges: [

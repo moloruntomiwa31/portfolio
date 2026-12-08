@@ -37,6 +37,39 @@
     { date: ["Nov 2021 -", "Aug 2026"], degree: "B.Sc. Pure Mathematics", school: "University of Lagos" },
   ];
 
+  const email = "moloruntomiwa31@gmail.com";
+
+  const teaching = [
+    { role: "Online Maths Tutor", org: "Mathbridge Academy", url: "https://www.mathbridgeacademy.org" },
+  ];
+
+  const volunteering = [
+    { date: ["2025 -", "2026"], role: "Academic Team", org: "NAMSSN, University of Lagos" },
+    { date: ["2024 -", "2025"], role: "Media Team", org: "NAMSSN, University of Lagos" },
+  ];
+
+  const hackathons = [
+    {
+      year: "2026",
+      event: "Cavista Hackathon",
+      award: "Tech Visionary Award · team BugBusters",
+      project: "Sentinel",
+      url: "https://github.com/moloruntomiwa31/sentinel-frontend",
+      summary:
+        "AI hospital management platform, recognised for innovation and impact. Real-time patient monitoring with deterioration alerts and a live ward-capacity dashboard for staff.",
+    },
+    {
+      year: "2024",
+      event: "Fusion Tech Fest",
+      host: "hosted by GenZ Techies",
+      award: "2nd place · team BugBusters",
+      project: "MobiMaternity",
+      url: "https://github.com/moloruntomiwa31/mobi-maternity-frontend",
+      summary:
+        "mHealth platform to reduce maternal mortality in Nigeria, with AI risk assessment for pregnant women and telemedicine consultations.",
+    },
+  ];
+
   // "May 2024 - Present" -> ["May 2024 -", "Present"]
   const splitDate = (date: string) => {
     const [start, end] = date.split(" - ");
@@ -114,9 +147,15 @@
 <section id="about" class="pt-24 md:pt-32 grid lg:grid-cols-12 gap-x-10 gap-y-14 md:gap-y-16">
   <!-- Left: statement, portrait, bio -->
   <div class="lg:col-span-7 space-y-12 md:space-y-24">
+    <div class="space-y-6 md:space-y-8">
+      <p class="meta inline-flex items-center gap-2 text-neutral-300" use:reveal>
+        <span class="status-dot" aria-hidden="true"></span>
+        Open to frontend &amp; mobile roles · Remote or Lagos
+      </p>
     <h1 class="display text-[2.6rem] sm:text-[3.4rem] xl:text-[4.2rem] max-w-[13ch]" use:reveal>
       I build interfaces that load fast, feel calm, and get the details right.
     </h1>
+    </div>
 
     <!-- Phones: photo floats left and the bio wraps around it. sm and up: two columns. -->
     <div class="flow-root sm:grid sm:grid-cols-[minmax(0,240px)_1fr] sm:gap-8 sm:items-start">
@@ -136,7 +175,12 @@
           I'm at Stranerd, an edutech startup, building components and integrations. I'm learning
           <span class="text-white font-medium">React Native</span> and machine learning.
         </p>
-        <p>Outside work: content creation, photography and teaching.</p>
+        <p>
+          Outside work:
+          <a href="https://www.youtube.com/@vybnhq" target="_blank" rel="noopener noreferrer" class="text-link">content creation</a>,
+          <a href="https://tomthegrapher.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-link">photography</a>
+          and teaching.
+        </p>
       </div>
     </div>
 
@@ -157,6 +201,34 @@
             {/each}
           </ul>
         </div>
+      {/each}
+    </div>
+
+    <!-- Hackathons -->
+    <div id="hackathons" class="scroll-mt-24">
+      <h2 class="label mb-2" use:reveal>hackathons</h2>
+      {#each hackathons as h, i}
+        <article class="stack-row" use:reveal={i * 0.06}>
+          <p class="meta pt-1">
+            <span class="text-neutral-600">{h.year}</span><br />{h.event}{#if h.host}<br /><span class="normal-case text-neutral-500">{h.host}</span>{/if}
+          </p>
+          <div class="space-y-1.5">
+            <p class="inline-flex items-center gap-1.5 meta text-[#d9f99d]">
+              <Icon icon="tabler:trophy" width="13" height="13" />{h.award}
+            </p>
+            <h3 class="stack-item !text-[1.2rem] sm:!text-[1.3rem]">
+              {#if h.url}
+                <a href={h.url} target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-1">
+                  <span class="u-link">{h.project}</span>
+                  <Icon icon="tabler:arrow-up-right" width="16" height="16" />
+                </a>
+              {:else}
+                {h.project}
+              {/if}
+            </h3>
+            <p class="body-copy text-neutral-400 max-w-[52ch]">{h.summary}</p>
+          </div>
+        </article>
       {/each}
     </div>
   </div>
@@ -189,7 +261,8 @@
               <Icon icon="tabler:arrow-up-right" width="14" height="14" class="mt-0.5 opacity-0 group-hover:opacity-100 transition-opacity" />
             </a>
             <p class="text-[0.9rem] text-neutral-300 leading-snug">{t.company}</p>
-            <p class="text-[0.72rem] text-neutral-400 mt-1">
+            <p class="text-[0.85rem] text-neutral-400 leading-snug mt-1.5 max-w-[42ch]">{exp.description}</p>
+            <p class="text-[0.72rem] text-neutral-500 mt-1.5">
               {exp.badges.map((b) => b.skillName).join(" · ")}
             </p>
           </div>
@@ -197,7 +270,36 @@
       {/each}
     </ol>
 
-    <a href={resumeLink} target="_blank" rel="noopener noreferrer" class="label u-link inline-flex items-center gap-1 mt-10">
+    <h2 class="label mb-8 mt-12 md:mt-16" use:reveal>teaching</h2>
+    <ol class="space-y-9">
+      {#each teaching as t}
+        <li class="grid grid-cols-[84px_1fr] sm:grid-cols-[96px_1fr] gap-3 sm:gap-4" use:reveal>
+          <p class="meta pt-0.5">Online</p>
+          <div>
+            <a href={t.url} target="_blank" rel="noopener noreferrer" class="group inline-flex items-start gap-1">
+              <span class="font-semibold text-[0.95rem] leading-tight u-link">{t.role}</span>
+              <Icon icon="tabler:arrow-up-right" width="14" height="14" class="mt-0.5 opacity-0 group-hover:opacity-100 transition-opacity" />
+            </a>
+            <p class="text-[0.9rem] text-neutral-300 leading-snug">{t.org}</p>
+          </div>
+        </li>
+      {/each}
+    </ol>
+
+    <h2 class="label mb-8 mt-12 md:mt-16" use:reveal>volunteering</h2>
+    <ol class="space-y-9">
+      {#each volunteering as v}
+        <li class="grid grid-cols-[84px_1fr] sm:grid-cols-[96px_1fr] gap-3 sm:gap-4" use:reveal>
+          <p class="meta pt-0.5">{v.date[0]}<br />{v.date[1]}</p>
+          <div>
+            <p class="font-semibold text-[0.95rem] leading-tight">{v.role}</p>
+            <p class="text-[0.9rem] text-neutral-300 leading-snug">{v.org}</p>
+          </div>
+        </li>
+      {/each}
+    </ol>
+
+    <a href={resumeLink} target="_blank" rel="noopener noreferrer" class="label u-link inline-flex items-center gap-1 mt-12">
       full résumé <Icon icon="tabler:arrow-up-right" width="15" height="15" />
     </a>
   </aside>
@@ -249,6 +351,9 @@
       <p class="body-copy max-w-[40ch]">
         Have a project or role in mind? Send a note.
       </p>
+      <a href="mailto:{email}" class="stack-item u-link inline-flex items-center gap-2 mt-5 break-all">
+        {email} <Icon icon="tabler:arrow-up-right" width="18" height="18" class="shrink-0" />
+      </a>
     </div>
 
     <ul class="space-y-1.5" use:reveal={0.1}>
@@ -302,4 +407,5 @@
 <footer class="py-8 border-t border-neutral-800 flex flex-wrap justify-between gap-3 meta">
   <span>© {new Date().getFullYear()} Aderibigbe Michael O.</span>
   <span>Built with SvelteKit, Tailwind &amp; Lenis</span>
+  <a href="#top" class="u-link inline-flex items-center gap-1 text-neutral-300">back to top <Icon icon="tabler:arrow-up" width="12" height="12" /></a>
 </footer>
