@@ -6,11 +6,14 @@
   import { reveal } from "$lib/reveal";
   import Icon from "@iconify/svelte";
   import emailjs from "@emailjs/browser";
-  import ogImage from "../../static/ogImage.png";
 
   const title = "Aderibigbe Michael O. | Frontend Developer";
   const description =
     "Frontend developer in Lagos building fast, accessible web apps with Vue, React and Next.js.";
+
+  // Absolute in production builds so link previews work (see vite.config.ts).
+  const siteUrl = __SITE_URL__;
+  const ogImage = `${siteUrl}/ogImage.png`;
 
   const resumeLink =
     import.meta.env.VITE_RESUME_LINK ||
@@ -96,6 +99,8 @@
 <svelte:head>
   <title>{title}</title>
   <meta name="description" content={description} />
+  <meta property="og:type" content="website" />
+  {#if siteUrl}<meta property="og:url" content={siteUrl} />{/if}
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:image" content={ogImage} />
