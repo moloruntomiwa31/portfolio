@@ -6,7 +6,7 @@ export const projects = readable<Project[]>([
 		imagePath: "/venuza-img.png",
 		title: "Venuza",
 		description:
-			"An event discovery and ticketing platform for concerts, art, theatre and nightlife. Attendees browse, book and keep tickets in one wallet, while organizers publish events, sell tickets through Paystack, manage guest lists and check people in at the door with QR codes.",
+			"Event discovery and ticketing. Attendees book and store tickets; organizers sell through Paystack and check guests in by QR code.",
 		skillSets: [
 			{
 				icon: "logos:nextjs-icon",
@@ -33,9 +33,9 @@ export const projects = readable<Project[]>([
 	},
 	{
 		imagePath: "/mathbridge-screenshot.png",
-		title: "Mathbridge Edutech Website",
+		title: "Mathbridge Academy",
 		description:
-			"An interactive educational platform for Mathbridge Academy, delivering dynamic STEM learning programs, course showcases, engaging micro-animations, and direct student inquiry and enrollment flows.",
+			"Website for Mathbridge Academy: STEM programs, course pages and student enrollment.",
 		skillSets: [
 			{
 				icon: "logos:nextjs-icon",
@@ -64,7 +64,7 @@ export const projects = readable<Project[]>([
 		imagePath: "/railswitch-img.png",
 		title: "RailSwitch",
 		description:
-			"A full-stack SaaS platform featuring a multi-tenant dashboard and client-facing portal. Includes secure authentication flows, role-based access control, and real-time data management built with a modern monorepo architecture.",
+			"Multi-tenant SaaS with an admin dashboard, client portal, auth and role-based access.",
 		skillSets: [
 			{
 				icon: "material-icon-theme:react-ts",
@@ -89,7 +89,7 @@ export const projects = readable<Project[]>([
 		imagePath: "/audiophile-img.png",
 		title: "Audiophile",
 		description:
-			"Premium audio equipment e-commerce platform offering high-quality headphones, speakers, and earphones with seamless shopping experience and secure checkout.",
+			"E-commerce store for headphones, speakers and earphones, with cart and checkout.",
 		skillSets: [
 			{
 				icon: "logos:nextjs-icon",
@@ -114,7 +114,7 @@ export const projects = readable<Project[]>([
 		imagePath: "/nutri-lens-img.png",
 		title: "Nutri-Lens",
 		description:
-			"Nutri-lens is a cutting-edge nutritional assistant designed to revolutionize your health and meal planning journey! It provides personalized meal plans, recipes, and nutritional information.",
+			"AI nutrition assistant for personalised meal plans, recipes and nutrition facts.",
 		skillSets: [
 			{
 				icon: "logos:nuxt-icon",
@@ -141,9 +141,9 @@ export const projects = readable<Project[]>([
 	},
 	{
 		imagePath: "/fta-project-img.png",
-		title: "Fundamental Theorem of Arithmetic (FTA) Computational Study",
+		title: "FTA Computational Study",
 		description:
-			"My final year research project analyzing trial division algorithms for integer prime factorization. Implements four algorithmic variants (Basic, Odd-Only, 6k±1, and Prime-Only with Sieve), deterministic Miller-Rabin primality testing, and performance benchmarks across structured integer datasets.",
+			"Final-year research: benchmarking four trial-division variants for prime factorization, with Miller-Rabin testing.",
 		skillSets: [
 			{
 				icon: "logos:python",

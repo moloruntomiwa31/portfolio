@@ -10,7 +10,7 @@
 
   const title = "Aderibigbe Michael O. | Frontend Developer";
   const description =
-    "Frontend Developer specializing in Vue.js, React.js, and Next.js, with a growing interest in machine learning and AI. Building high-performance, accessible web experiences with 3+ years of hands-on experience.";
+    "Frontend developer in Lagos building fast, accessible web apps with Vue, React and Next.js.";
 
   const resumeLink =
     import.meta.env.VITE_RESUME_LINK ||
@@ -123,24 +123,14 @@
       </div>
       <div class="body-copy space-y-3 max-w-[46ch]" use:reveal={0.2}>
         <p>
-          I'm <strong class="font-semibold">Aderibigbe Michael</strong>, a frontend developer from Lagos,
-          Nigeria, building for the web mostly with Vue.js and React, and comfortable jumping between
-          whatever the project needs. I studied Pure Mathematics at the University of Lagos, which still
-          shapes how I break problems down.
+          I'm <strong class="font-semibold">Aderibigbe Michael</strong>, a frontend developer in Lagos
+          working mostly with Vue.js and React. I studied Pure Mathematics at the University of Lagos.
         </p>
         <p>
-          Right now I'm at Stranerd, an edutech startup, where I work on web components, performance,
-          and API integrations. I also have a growing interest in machine learning and AI, and how
-          intelligent models can sit quietly inside intuitive interfaces.
+          I'm at Stranerd, an edutech startup, building components and integrations. I'm learning
+          <span class="text-white font-medium">React Native</span> and machine learning.
         </p>
-        <p>
-          Lately I've started learning <span class="text-white font-medium">React Native</span>, taking
-          what I know from the web into mobile development.
-        </p>
-        <p>
-          Outside work I make content on TikTok, shoot photography, and get lost in UI details most
-          people never notice.
-        </p>
+        <p>Outside work: content creation, photography and teaching.</p>
       </div>
     </div>
 
@@ -251,8 +241,7 @@
     <div use:reveal>
       <h2 class="label mb-4">contact</h2>
       <p class="body-copy max-w-[40ch]">
-        Working on something interesting, have a role you think I'd fit, or just want to talk? Send a
-        note and I'll get back to you.
+        Have a project or role in mind? Send a note.
       </p>
     </div>
 

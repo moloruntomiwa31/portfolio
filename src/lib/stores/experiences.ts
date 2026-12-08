@@ -6,7 +6,7 @@ export const experiences = readable<Experience[]>([
     date: "May 2024 - Present",
     title: "Frontend Developer, Stranerd",
     description:
-      "Stranerd is an edutech company focused on digitalizing all aspects of education. At Stranerd, I build and maintain web components and layouts, optimize web applications, enhance landing pages, and integrate RESTful APIs to ensure real-time data flow.",
+      "Build web components and landing pages, improve performance and integrate REST APIs for an edutech startup.",
     badges: [
       {
         icon: "logos:vue",
@@ -31,7 +31,7 @@ export const experiences = readable<Experience[]>([
     date: "October - November 2025",
     title: "Frontend Developer, HNG Internship",
     description:
-      "Participated in the HNG internship program, gaining hands-on experience in frontend development. Worked on real-world projects, collaborated with cross-functional teams, and enhanced skills in modern web development technologies and best practices.",
+      "Shipped frontend projects with cross-functional teams in a fast-paced internship.",
     badges: [
       {
         icon: "logos:javascript",
@@ -72,7 +72,7 @@ export const experiences = readable<Experience[]>([
     date: "June 2023 - December 2024",
     title: "Frontend Developer, AG GLOWSENSE",
     description:
-      "AG Glowsense is a beauty, cosmetics, and skincare company specializing in delivering high-quality products. I developed and maintain the full-stack e-commerce platform, focusing on optimizing frontend performance and responsiveness. I also implemented secure user authentication and data storage, while integrating the Gemini Chat Assistant to improve customer support.",
+      "Built the skincare brand's e-commerce site, with auth, data storage and a Gemini support chat.",
     badges: [
       {
         icon: "logos:vue",
