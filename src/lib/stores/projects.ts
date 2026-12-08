@@ -82,35 +82,6 @@ export const projects = readable<Project[]>([
 		urlPath: "https://audiophile-31.vercel.app/",
 	},
 	{
-		imagePath: "/devlinks-img.png",
-		title: "Devlinks",
-		description:
-			"A profile-building app for developers to create and preview custom profiles. Shareable links enable easy sharing with others.",
-		skillSets: [
-			{
-				icon: "logos:nuxt-icon",
-				skillName: "Nuxt.js",
-			},
-			{
-				icon: "logos:typescript-icon",
-				skillName: "Typescript",
-			},
-			{
-				icon: "logos:firebase",
-				skillName: "Firebase",
-			},
-			{
-				icon: "logos:pinia",
-				skillName: "Pinia",
-			},
-			{
-				icon: "logos:tailwindcss-icon",
-				skillName: "TailwindCSS",
-			},
-		],
-		urlPath: "https://devlinks-31.vercel.app/",
-	},
-	{
 		imagePath: "/nutri-lens-img.png",
 		title: "Nutri-Lens",
 		description:
@@ -138,31 +109,6 @@ export const projects = readable<Project[]>([
 			},
 		],
 		urlPath: "https://nutri-lens.vercel.app/",
-	},
-	{
-		imagePath: "/kanban.png",
-		title: "Kanban Task Manager",
-		description:
-			"A task manager app for organizing tasks into boards with customizable columns where tasks can have description, subtasks.",
-		skillSets: [
-			{
-				icon: "material-icon-theme:react-ts",
-				skillName: "React.js",
-			},
-			{
-				icon: "logos:javascript",
-				skillName: "Javascript",
-			},
-			{
-				icon: "devicon:zustand",
-				skillName: "Zustand",
-			},
-			{
-				icon: "logos:tailwindcss-icon",
-				skillName: "TailwindCSS",
-			},
-		],
-		urlPath: "https://react-kanban-two-lovat.vercel.app/",
 	},
 	{
 		imagePath: "/fta-project-img.png",
