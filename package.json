@@ -11,7 +11,7 @@
 	},
 	"devDependencies": {
 		"@iconify/svelte": "^4.0.2",
-		"@sveltejs/adapter-vercel": "^5.10.3",
+		"@sveltejs/adapter-static": "^3.0.11",
 		"@sveltejs/kit": "^2.0.0",
 		"@sveltejs/vite-plugin-svelte": "^3.0.0",
 		"@types/node": "^22.20.7",
@@ -27,5 +27,8 @@
 	"type": "module",
 	"dependencies": {
 		"@emailjs/browser": "^4.4.1"
+	},
+	"engines": {
+		"node": ">=22"
 	}
 }
