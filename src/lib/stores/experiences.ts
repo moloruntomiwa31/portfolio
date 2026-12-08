@@ -4,7 +4,7 @@ import { readable } from "svelte/store";
 export const experiences = readable<Experience[]>([
   {
     date: "May 2024 - Present",
-    title: "Frontend Developer, Stranerd",
+    title: "Frontend Developer Intern, Stranerd",
     description:
       "Build web components and landing pages, improve performance and integrate REST APIs for an edutech startup.",
     badges: [

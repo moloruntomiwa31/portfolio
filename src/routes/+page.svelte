@@ -106,15 +106,16 @@
 </svelte:head>
 
 <!-- ========== HERO + ABOUT + EXPERIENCE ========== -->
-<section id="about" class="pt-28 md:pt-32 grid lg:grid-cols-12 gap-x-10 gap-y-16">
+<section id="about" class="pt-24 md:pt-32 grid lg:grid-cols-12 gap-x-10 gap-y-14 md:gap-y-16">
   <!-- Left: statement, portrait, bio -->
-  <div class="lg:col-span-7 space-y-16 md:space-y-24">
+  <div class="lg:col-span-7 space-y-12 md:space-y-24">
     <h1 class="display text-[2.6rem] sm:text-[3.4rem] xl:text-[4.2rem] max-w-[13ch]" use:reveal>
       I build interfaces that load fast, feel calm, and get the details right.
     </h1>
 
-    <div class="grid sm:grid-cols-[minmax(0,240px)_1fr] gap-6 sm:gap-8 items-start">
-      <div class="overflow-hidden aspect-square bg-neutral-900" use:reveal={0.1}>
+    <!-- Phones: photo floats left and the bio wraps around it. sm and up: two columns. -->
+    <div class="flow-root sm:grid sm:grid-cols-[minmax(0,240px)_1fr] sm:gap-8 sm:items-start">
+      <div class="float-left mr-4 mb-2 mt-1 w-28 sm:float-none sm:m-0 sm:w-auto overflow-hidden aspect-square bg-neutral-900" use:reveal={0.1}>
         <img
           src="/oloruntomiwa-headshot.jpeg"
           alt="Portrait of Aderibigbe Michael"
@@ -158,9 +159,9 @@
   <!-- Right: experience timeline -->
   <aside class="lg:col-span-5 lg:pl-6 xl:pl-16">
     <h2 class="label mb-8" use:reveal>education</h2>
-    <ol class="space-y-9 mb-16">
+    <ol class="space-y-9 mb-12 md:mb-16">
       {#each education as edu}
-        <li class="grid grid-cols-[96px_1fr] gap-4" use:reveal>
+        <li class="grid grid-cols-[84px_1fr] sm:grid-cols-[96px_1fr] gap-3 sm:gap-4" use:reveal>
           <p class="meta pt-0.5">{edu.date[0]}<br />{edu.date[1]}</p>
           <div>
             <p class="font-semibold text-[0.95rem] leading-tight">{edu.degree}</p>
@@ -175,7 +176,7 @@
       {#each $experiences as exp, i}
         {@const d = splitDate(exp.date)}
         {@const t = splitTitle(exp.title)}
-        <li class="grid grid-cols-[96px_1fr] gap-4" use:reveal={i * 0.06}>
+        <li class="grid grid-cols-[84px_1fr] sm:grid-cols-[96px_1fr] gap-3 sm:gap-4" use:reveal={i * 0.06}>
           <p class="meta pt-0.5">{d[0]}<br />{d[1]}</p>
           <div>
             <a href={exp.path} target="_blank" rel="noopener noreferrer" class="group inline-flex items-start gap-1">
@@ -198,7 +199,7 @@
 </section>
 
 <!-- ========== PROJECTS ========== -->
-<section id="projects" class="pt-32 md:pt-44 scroll-mt-16">
+<section id="projects" class="pt-20 md:pt-44 scroll-mt-16">
   <div class="flex items-end justify-between mb-10 border-b border-neutral-700 pb-3" use:reveal>
     <h2 class="label">selected projects</h2>
     <span class="meta">{String($projects.length).padStart(2, "0")}</span>
@@ -216,7 +217,7 @@
               class="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-all duration-700 ease-out"
             />
           </div>
-          <div class="grid grid-cols-[40px_1fr] gap-3 mt-4">
+          <div class="grid grid-cols-[28px_1fr] sm:grid-cols-[40px_1fr] gap-2 sm:gap-3 mt-4">
             <span class="meta pt-1">{String(i + 1).padStart(2, "0")}</span>
             <div class="space-y-1.5">
               <h3 class="font-semibold text-[0.98rem] leading-tight flex items-start gap-1">
@@ -236,8 +237,8 @@
 </section>
 
 <!-- ========== CONTACT ========== -->
-<section id="contact" class="pt-32 md:pt-44 pb-12 grid lg:grid-cols-12 gap-x-10 gap-y-16 scroll-mt-16">
-  <div class="lg:col-span-5 space-y-12">
+<section id="contact" class="pt-20 md:pt-44 pb-12 grid lg:grid-cols-12 gap-x-10 gap-y-12 md:gap-y-16 scroll-mt-16">
+  <div class="lg:col-span-5 space-y-10 md:space-y-12">
     <div use:reveal>
       <h2 class="label mb-4">contact</h2>
       <p class="body-copy max-w-[40ch]">
