@@ -3,6 +3,35 @@ import { readable } from "svelte/store";
 
 export const projects = readable<Project[]>([
 	{
+		imagePath: "/venuza-img.png",
+		title: "Venuza",
+		description:
+			"An event discovery and ticketing platform for concerts, art, theatre and nightlife. Attendees browse, book and keep tickets in one wallet, while organizers publish events, sell tickets through Paystack, manage guest lists and check people in at the door with QR codes.",
+		skillSets: [
+			{
+				icon: "logos:nextjs-icon",
+				skillName: "Next.js",
+			},
+			{
+				icon: "logos:typescript-icon",
+				skillName: "TypeScript",
+			},
+			{
+				icon: "logos:supabase-icon",
+				skillName: "Supabase",
+			},
+			{
+				icon: "logos:tailwindcss-icon",
+				skillName: "TailwindCSS",
+			},
+			{
+				icon: "simple-icons:paystack",
+				skillName: "Paystack",
+			},
+		],
+		urlPath: "https://github.com/moloruntomiwa31",
+	},
+	{
 		imagePath: "/mathbridge-screenshot.png",
 		title: "Mathbridge Edutech Website",
 		description:

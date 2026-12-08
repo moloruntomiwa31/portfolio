@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&display=swap");
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -47,8 +47,7 @@ html.lenis body {
 }
 
 /* ============ TYPE ============ */
-/* Display: Bricolage Grotesque, accents: Instrument Serif italic,
-   body: Geist, small print: Geist Mono */
+/* Display: Bricolage Grotesque, body: Geist, small print: Geist Mono */
 .display {
   font-family: "Bricolage Grotesque", sans-serif;
   font-variation-settings: "opsz" 96;
@@ -57,17 +56,6 @@ html.lenis body {
   line-height: 0.95;
 }
 
-.serif {
-  font-family: "Instrument Serif", serif;
-  font-style: italic;
-  font-weight: 400;
-  letter-spacing: -0.01em;
-}
-
-.display .serif {
-  font-size: 1.08em;
-  letter-spacing: -0.02em;
-}
 
 .label {
   font-family: "Bricolage Grotesque", sans-serif;

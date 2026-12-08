@@ -31,7 +31,7 @@
   ];
 
   const education = [
-    { date: ["Nov 2021 -", "Aug 2026"], degree: "B.Sc. Mathematics", school: "University of Lagos" },
+    { date: ["Nov 2021 -", "Aug 2026"], degree: "B.Sc. Pure Mathematics", school: "University of Lagos" },
   ];
 
   // "May 2024 - Present" -> ["May 2024 -", "Present"]
@@ -110,7 +110,7 @@
   <!-- Left: statement, portrait, bio -->
   <div class="lg:col-span-7 space-y-16 md:space-y-24">
     <h1 class="display text-[2.6rem] sm:text-[3.4rem] xl:text-[4.2rem] max-w-[13ch]" use:reveal>
-      I build interfaces that load fast, feel <span class="serif">calm</span>, and get the <span class="serif">details</span> right.
+      I build interfaces that load fast, feel calm, and get the details right.
     </h1>
 
     <div class="grid sm:grid-cols-[minmax(0,240px)_1fr] gap-6 sm:gap-8 items-start">
@@ -125,7 +125,7 @@
         <p>
           I'm <strong class="font-semibold">Aderibigbe Michael</strong>, a frontend developer from Lagos,
           Nigeria, building for the web mostly with Vue.js and React, and comfortable jumping between
-          whatever the project needs. I studied Mathematics at the University of Lagos, which still
+          whatever the project needs. I studied Pure Mathematics at the University of Lagos, which still
           shapes how I break problems down.
         </p>
         <p>
@@ -299,7 +299,7 @@
 
   <div class="lg:col-span-7 flex lg:items-end">
     <p class="display text-[2.4rem] sm:text-[3.2rem] xl:text-[4rem] max-w-[16ch]" use:reveal>
-      I love clean <span class="serif">type</span>, quiet motion, and details most people never <span class="serif">notice</span>.
+      I love clean type, quiet motion, and details most people never notice.
     </p>
   </div>
 </section>
