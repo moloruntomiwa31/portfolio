@@ -29,7 +29,7 @@ export const projects = readable<Project[]>([
 				skillName: "Paystack",
 			},
 		],
-		urlPath: "https://github.com/moloruntomiwa31",
+		urlPath: "https://github.com/moloruntomiwa31/venuza",
 	},
 	{
 		imagePath: "/mathbridge-screenshot.png",
