@@ -150,7 +150,7 @@
     <div class="space-y-6 md:space-y-8">
       <p class="meta inline-flex items-center gap-2 text-neutral-300" use:reveal>
         <span class="status-dot" aria-hidden="true"></span>
-        Open to frontend &amp; mobile roles · Remote or Lagos
+        Open to frontend roles · Remote or Lagos, Nigeria
       </p>
     <h1 class="display text-[2.6rem] sm:text-[3.4rem] xl:text-[4.2rem] max-w-[13ch]" use:reveal>
       I build interfaces that load fast, feel <span class="mark">calm</span>, and get the <span class="mark">details</span> right.
