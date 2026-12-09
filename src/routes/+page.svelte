@@ -153,7 +153,7 @@
         Open to frontend &amp; mobile roles · Remote or Lagos
       </p>
     <h1 class="display text-[2.6rem] sm:text-[3.4rem] xl:text-[4.2rem] max-w-[13ch]" use:reveal>
-      I build interfaces that load fast, feel calm, and get the details right.
+      I build interfaces that load fast, feel <span class="mark">calm</span>, and get the <span class="mark">details</span> right.
     </h1>
     </div>
 
@@ -168,12 +168,12 @@
       </div>
       <div class="body-copy space-y-3 max-w-[46ch]" use:reveal={0.2}>
         <p>
-          I'm <strong class="font-semibold">Aderibigbe Michael</strong>, a frontend developer in Lagos
+          I'm <strong class="mark-sm">Aderibigbe Michael</strong>, a frontend developer in Lagos
           working mostly with Vue.js and React. I studied Pure Mathematics at the University of Lagos.
         </p>
         <p>
           I'm at Stranerd, an edutech startup, building components and integrations. I'm learning
-          <span class="text-white font-medium">React Native</span> and machine learning.
+          <span class="mark-sm">React Native</span> and machine learning.
         </p>
         <p>
           Outside work:
@@ -399,7 +399,7 @@
 
   <div class="lg:col-span-7 flex lg:items-end">
     <p class="display text-[2.4rem] sm:text-[3.2rem] xl:text-[4rem] max-w-[16ch]" use:reveal>
-      I love clean type, quiet motion, and details most people never notice.
+      I love <span class="mark">clean type</span>, quiet motion, and details most people never <span class="mark">notice</span>.
     </p>
   </div>
 </section>

@@ -189,3 +189,33 @@ html.lenis body {
 @media (prefers-reduced-motion: reduce) {
   .status-dot { animation: none; }
 }
+
+/* Orange highlight box for key words, tilted slightly.
+   Used in the big headlines and on a few words in the bio. */
+.mark {
+  display: inline-block;
+  background: #ff6a1a;
+  color: #000;
+  padding: 0 0.14em 0.04em;
+  margin: 0 0.02em 0 0;
+  transform: rotate(-2.5deg);
+  line-height: 1;
+}
+.mark:nth-of-type(even) {
+  transform: rotate(2deg);
+}
+/* Smaller box for body text */
+.mark-sm {
+  display: inline-block;
+  background: #ff6a1a;
+  color: #000;
+  font-weight: 600;
+  padding: 0.05em 0.35em;
+  transform: rotate(-2deg);
+  line-height: 1.2;
+}
+
+/* Section titles (education, experience, stack, ...) in the accent orange. */
+h2.label {
+  color: #ff6a1a;
+}
